@@ -1,0 +1,75 @@
+{
+  "version": "1.0",
+  "stage": "previewed",
+  "createdAt": "2026-12-02T11:28:14.808Z",
+  "updatedAt": "2026-12-02T11:28:48.230Z",
+  "slug": "l-intelligence-comincia-con-una-domanda-non-con-una-ricerca",
+  "inboxFolder": "incoming/pubblicazioni/l-intelligence-comincia-con-una-domanda-non-con-una-ricerca",
+  "inputs": {
+    "source": "incoming/pubblicazioni/l-intelligence-comincia-con-una-domanda-non-con-una-ricerca/source.docx",
+    "pdf": "incoming/pubblicazioni/l-intelligence-comincia-con-una-domanda-non-con-una-ricerca/document.pdf",
+    "image": "incoming/pubblicazioni/l-intelligence-comincia-con-una-domanda-non-con-una-ricerca/cover.png"
+  },
+  "suggested": {
+    "theme": "Indicator Based Analysis, scenari, warning e monitoraggio intelligence",
+    "tags": [
+      "indicator based analysis",
+      "scenario analysis",
+      "warning intelligence",
+      "intelligence analysis",
+      "metodologia intelligence",
+      "Lab4Int"
+    ],
+    "focus": "Il contributo collega eventi osservabili, ipotesi, driver e scenari, trasformando l'osservazione in un sistema di monitoraggio aggiornabile e utile al warning.",
+    "classificationConfidence": 0.95
+  },
+  "approved": {
+    "theme": "Structured Analytic Techniques (SATs)",
+    "tags": [
+      "structured analytic techniques",
+      "SATs",
+      "analisi strutturata",
+      "intelligence analysis",
+      "metodologia intelligence",
+      "Lab4Int"
+    ],
+    "focus": "Il contributo esamina come strutturare il ragionamento analitico, rendere esplicite le ipotesi e sottoporre i giudizi a un processo verificabile e replicabile.",
+    "source": "editorial-studio"
+  },
+  "extracted": {
+    "title": "L'INTELLIGENCE COMINCIA CON UNA DOMANDA, NON CON UNA RICERCA",
+    "slug": "l-intelligence-comincia-con-una-domanda-non-con-una-ricerca",
+    "description": "Dalle esigenze del decisore alla formulazione degli Intelligence Requirements: perché la qualità dell'analisi dipende anche dalla qualità delle domande che la orientano.",
+    "theme": "Structured Analytic Techniques (SATs)",
+    "tags": [
+      "structured analytic techniques",
+      "SATs",
+      "analisi strutturata",
+      "intelligence analysis",
+      "metodologia intelligence",
+      "Lab4Int"
+    ],
+    "visibleFrom": "2026-12-02",
+    "topics": [
+      "1. Prima di cercare, comprendere che cosa dobbiamo conoscere",
+      "2. Il punto di partenza del ciclo intelligence",
+      "3. Dal bisogno del decisore all'Intelligence Requirement",
+      "4. Domanda intelligence, requisito informativo e attività di raccolta",
+      "6. Un esempio applicativo: dalla richiesta generica al requisito intelligence"
+    ],
+    "focus": "Il contributo esamina come strutturare il ragionamento analitico, rendere esplicite le ipotesi e sottoporre i giudizi a un processo verificabile e replicabile.",
+    "classificationSource": "approved",
+    "classificationConfidence": null
+  },
+  "outputs": {
+    "markdown": "src/content/pubblicazioni/l-intelligence-comincia-con-una-domanda-non-con-una-ricerca.md",
+    "pdf": "public/documenti/l-intelligence-comincia-con-una-domanda-non-con-una-ricerca.pdf",
+    "image": "public/images/publications/articoli/l-intelligence-comincia-con-una-domanda-non-con-una-ricerca-thumbnail.png",
+    "pageUrl": "/pubblicazioni/l-intelligence-comincia-con-una-domanda-non-con-una-ricerca/"
+  },
+  "checks": {
+    "publicationProfile": "passed",
+    "astroBuild": "passed",
+    "thumbnail": "present"
+  }
+}

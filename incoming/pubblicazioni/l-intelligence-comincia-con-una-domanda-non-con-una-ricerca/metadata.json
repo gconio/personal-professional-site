@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 3,
+  "application": "Lab4Int Editorial Studio",
+  "applicationVersion": "0.8.0-rc.2",
+  "status": "imported",
+  "importedAt": "2026-12-02T11:27:28.544Z",
+  "title": "L'INTELLIGENCE COMINCIA CON UNA DOMANDA, NON CON UNA RICERCA",
+  "description": "Dalle esigenze del decisore alla formulazione degli Intelligence Requirements: perché la qualità dell'analisi dipende anche dalla qualità delle domande che la orientano.",
+  "author": "Giovanni Conio",
+  "category": "Articolo online / contributo online",
+  "slug": "l-intelligence-comincia-con-una-domanda-non-con-una-ricerca",
+  "theme": "Structured Analytic Techniques (SATs)",
+  "tags": [
+    "structured analytic techniques",
+    "SATs",
+    "analisi strutturata",
+    "intelligence analysis",
+    "metodologia intelligence",
+    "Lab4Int"
+  ],
+  "focus": "Il contributo esamina come strutturare il ragionamento analitico, rendere esplicite le ipotesi e sottoporre i giudizi a un processo verificabile e replicabile.",
+  "classificationApproval": {
+    "status": "approved",
+    "source": "editorial-studio",
+    "approvedAt": "2026-12-02T11:27:28.544Z"
+  },
+  "files": {
+    "docx": "source.docx",
+    "pdf": "document.pdf",
+    "image": "cover.png"
+  }
+}
