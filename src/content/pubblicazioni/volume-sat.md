@@ -4,6 +4,7 @@ description: "Scheda provvisoria per un progetto editoriale dedicato alle tecnic
 year: 2026
 type: "Progetto editoriale"
 link: ""
+public: false
 featured: false
 order: 2
 ---
