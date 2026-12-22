@@ -1,0 +1,62 @@
+---
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/global.css';
+---
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <title>404 · Pagina non trovata — Giovanni Conio | Lab4Int</title>
+  </head>
+  <body>
+    <Header />
+    <main>
+      <section class="hero" aria-labelledby="titolo">
+        <p class="eyebrow">Errore 404</p>
+        <h1 id="titolo">Pagina non trovata</h1>
+        <p class="hero-text">
+          L’indirizzo potrebbe essere errato o la pagina potrebbe essere stata spostata o rimossa.
+        </p>
+        <nav aria-label="Percorsi alternativi">
+          <div class="hero-actions">
+            <a class="button primary" href="/pubblicazioni/">Vai alle pubblicazioni</a>
+            <a class="button secondary" href="/">Torna alla home</a>
+          </div>
+          <div class="altre-sezioni">
+            <a class="text-link" href="/contatti/">Contatti</a>
+            <a class="text-link" href="/risorse/">Risorse</a>
+          </div>
+        </nav>
+      </section>
+    </main>
+    <Footer />
+  </body>
+</html>
+
+<style>
+  .eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    color: var(--secondary);
+  }
+  .eyebrow::before {
+    content: '';
+    width: 3rem;
+    height: 3px;
+    background: var(--accent);
+  }
+  .hero-text { max-width: 62ch; }
+  .altre-sezioni { display: flex; gap: 1.5rem; margin-top: 1.5rem; }
+  nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
+  nav a.secondary:hover, nav a.text-link:hover { color: var(--secondary); }
+  @media (max-width: 36rem) {
+    .hero { padding-block: 2.5rem; gap: 1rem; }
+    .button { width: 100%; }
+    .altre-sezioni { justify-content: center; }
+  }
+</style>
