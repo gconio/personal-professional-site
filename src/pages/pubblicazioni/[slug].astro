@@ -58,9 +58,25 @@ const siteUrl = 'https://giovanni.conio.lab4int.com';
 const pageUrl = `${siteUrl}/pubblicazioni/${pubblicazione.id}/`;
 const pageTitle = `${pubblicazione.data.title} — Pubblicazioni | Lab4Int`;
 const publicationType = pubblicazione.data.type.toLowerCase();
-const isBook = isManuale || publicationType.includes('libro') || pubblicazione.data.isbnPrint || pubblicazione.data.isbnEbook;
-const isArticle = publicationType.includes('articolo') || publicationType.includes('paper') || publicationType.includes('contributo');
-const publicationSchemaType = isBook ? 'Book' : isArticle ? 'Article' : 'CreativeWork';
+// Selezione editoriale per opera. La sola etichetta Paper non basta.
+const scholarlyIds = new Set([
+  'alpha-ach-analisi-ipotesi-concorrenti',
+  'alpha-indicator-based-analysis',
+  'alpha-teorema-bayes-analisi-intelligence',
+  'analytica-ach-venezuela-crisis',
+  'analisi-intelligence-basata-su-indicatori',
+  'analisi-intelligence-tra-arte-e-scienza',
+  'pensiero-critico-analisi-intelligence'
+]);
+const isBook = Boolean(isManuale || publicationType.includes('libro') || pubblicazione.data.isbnPrint || pubblicazione.data.isbnEbook);
+const isArticle = !isBook && /articolo|paper|contributo/.test(publicationType);
+const publicationSchemaType = isBook ? 'Book'
+  : !isArticle ? 'CreativeWork'
+  : scholarlyIds.has(pubblicazione.id) ? 'ScholarlyArticle' : 'Article';
+const isLabPublisher = publisherName === 'giovanni conio - lab4int';
+const sourceLink = pubblicazione.data.link;
+const originalUrl = sourceLink && /^https?:\/\//i.test(sourceLink) && new URL(sourceLink).pathname !== '/'
+  ? sourceLink : undefined;
 const publicationImage = pubblicazione.data.cover || pubblicazione.data.formatsImage || '/images/logo-gc.png';
 const publicationStructuredData = [
   {
@@ -78,19 +94,19 @@ const publicationStructuredData = [
       name: 'Giovanni CONIO',
       url: `${siteUrl}/chi-sono/`
     },
-    publisher: {
+    publisher: pubblicazione.data.publisher ? {
       '@type': 'Organization',
-      name: pubblicazione.data.publisher || 'Lab4Int - Intelligence Analysis Laboratory',
-      url: siteUrl,
-      logo: {
+      name: pubblicazione.data.publisher,
+      url: isLabPublisher ? siteUrl : undefined,
+      logo: isLabPublisher ? {
         '@type': 'ImageObject',
         url: `${siteUrl}/images/logo-gc.png`
-      }
-    },
+      } : undefined
+    } : undefined,
     isbn: pubblicazione.data.isbnPrint || pubblicazione.data.isbnEbook || undefined,
     bookFormat: isBook ? 'https://schema.org/Paperback' : undefined,
     keywords: pubblicazione.data.tags?.join(', ') || pubblicazione.data.theme || undefined,
-    sameAs: pubblicazione.data.link || undefined,
+    sameAs: originalUrl,
     encoding: pubblicazione.data.pdfUrl
       ? {
           '@type': 'MediaObject',
@@ -114,7 +130,7 @@ const publicationStructuredData = [
   title={pageTitle}
   description={pubblicazione.data.description}
   image={publicationImage}
-  type={isArticle ? 'article' : 'book'}
+  type={isBook ? 'book' : isArticle ? 'article' : 'website'}
   structuredData={publicationStructuredData}
 >
   <article class="article-page publication-page">
