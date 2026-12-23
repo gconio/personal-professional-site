@@ -2,12 +2,16 @@
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 
+import catalog from '../../../.editorial/reading-catalog.json';
+import { buildReadings } from '../../lib/readings.mjs';
+
 export async function getStaticPaths() {
   const pubblicazioni = await getCollection('pubblicazione', ({ data }) => data.public);
-  return pubblicazioni.map((pubblicazione) => ({ params: { slug: pubblicazione.id }, props: { pubblicazione } }));
+  const readings = buildReadings(pubblicazioni, catalog);
+  return pubblicazioni.map((pubblicazione) => ({ params: { slug: pubblicazione.id }, props: { pubblicazione, readings: readings.get(pubblicazione.id) || [] } }));
 }
 
-const { pubblicazione } = Astro.props;
+const { pubblicazione, readings } = Astro.props;
 const { Content: PublicationContent } = await render(pubblicazione);
 
 const hasFacts = pubblicazione.data.publisher || pubblicazione.data.theme || pubblicazione.data.isbnPrint || pubblicazione.data.isbnEbook || pubblicazione.data.link || pubblicazione.data.pdfUrl || pubblicazione.data.sourceStatus || pubblicazione.data.license;
@@ -192,6 +196,29 @@ const publicationStructuredData = [
     </div>
 
 
+    {readings.length > 0 && (
+      <section class="related-readings" aria-labelledby="related-title">
+        <h2 id="related-title">Letture correlate</h2>
+        <ul>
+          {readings.map((item: { id: string; title: string }) => (
+            <li><a href={`/pubblicazioni/${item.id}/`}>{item.title}</a></li>
+          ))}
+        </ul>
+      </section>
+    )}
+    <style>
+      @media (max-width: 617px) {
+        .publication-page .article-header h1 {
+          font-size: clamp(1.5rem, 7.5vw, 2.7rem);
+          overflow-wrap: anywhere;
+        }
+      }
+      .related-readings { margin-block: 2rem; border-top: 1px solid #b4975a; padding-top: 1.3rem; }
+      .related-readings h2 { font-size: 1.45rem; margin: 0 0 .75rem; }
+      .related-readings ul { list-style: none; margin: 0; padding: 0; }
+      .related-readings li { padding: .55rem 0; line-height: 1.55; }
+      .related-readings a { color: inherit; text-decoration: underline; text-underline-offset: .22em; overflow-wrap: anywhere; }
+    </style>
     <section class="panel publication-cta" aria-labelledby="publication-cta-title">
       <div>
         <p class="card-meta">{isManuale ? 'Manuale' : 'Approfondimento'}</p>

@@ -40,6 +40,11 @@ const pubblicazione = defineCollection({
     type: z.string(),
     publisher: z.string().optional(),
     theme: z.string().optional(),
+    readingPlan: z.object({
+      areas: z.array(z.string()).min(1).max(3),
+      keywords: z.array(z.string().trim().min(1)).max(15),
+      links: z.array(z.string()).min(2).max(3)
+    }).optional(),
     sourceStatus: z.string().optional(),
     license: z.string().optional(),
     tags: z.array(z.string()).default([]),
