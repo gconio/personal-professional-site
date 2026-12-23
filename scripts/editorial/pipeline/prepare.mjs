@@ -53,6 +53,9 @@ if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) {
   fail(`Slug non valido: ${slug}`);
 }
 
+const manifestFile = path.join(folder, "editorial-studio.json");
+const manifest = fs.existsSync(manifestFile) ? readJson(manifestFile) : {};
+if (manifest.readingPlan !== undefined && manifest.slug !== slug) fail("Letture riferite a un altro articolo.");
 const state = {
   version: "1.0",
   stage: "prepared",
@@ -80,6 +83,7 @@ const state = {
       : null,
   },
   extracted: {
+    ...(manifest.readingPlan !== undefined ? {readingPlan: manifest.readingPlan} : {}),
     title,
     slug,
     description,

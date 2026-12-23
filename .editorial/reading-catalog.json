@@ -1,0 +1,617 @@
+{
+  "version": 1,
+  "areas": {
+    "F": "Fondamenti e sistemi di intelligence",
+    "M": "Metodi e tecniche di analisi",
+    "C": "Cognizione e pensiero critico",
+    "W": "Scenari, indicatori e warning",
+    "O": "OSINT e inganno informativo",
+    "I": "Intelligenza artificiale e analisi",
+    "P": "Produzione e supporto alle decisioni",
+    "D": "Formazione e professione",
+    "E": "Etica e responsabilità"
+  },
+  "items": {
+    "ach-e-intelligenza-artificiale": {
+      "areas": [
+        "M",
+        "I",
+        "C"
+      ],
+      "keywords": [
+        "ACH",
+        "IA",
+        "ipotesi",
+        "delega"
+      ],
+      "links": [
+        "alpha-ach-analisi-ipotesi-concorrenti",
+        "linkedin-intelligenza-artificiale-analisi-informazioni",
+        "analytica-ach-venezuela-crisis"
+      ]
+    },
+    "aiaig-intelligence-compiacente": {
+      "areas": [
+        "E",
+        "C",
+        "P"
+      ],
+      "keywords": [
+        "indipendenza",
+        "pressioni",
+        "giudizio"
+      ],
+      "links": [
+        "quando-intelligence-fallisce",
+        "regola-chatham-house-intelligence"
+      ]
+    },
+    "aiaig-nota-metodologica": {
+      "areas": [
+        "M",
+        "P"
+      ],
+      "keywords": [
+        "pianificazione",
+        "requisiti",
+        "contesto"
+      ],
+      "links": [
+        "l-intelligence-comincia-con-una-domanda-non-con-una-ricerca",
+        "linkedin-rigore-analitico-intelligence"
+      ]
+    },
+    "alpha-ach-analisi-ipotesi-concorrenti": {
+      "areas": [
+        "M",
+        "C"
+      ],
+      "keywords": [
+        "ACH",
+        "ipotesi",
+        "SAT"
+      ],
+      "links": [
+        "analytica-ach-venezuela-crisis",
+        "ach-e-intelligenza-artificiale",
+        "alpha-teorema-bayes-analisi-intelligence"
+      ]
+    },
+    "alpha-indicator-based-analysis": {
+      "areas": [
+        "W",
+        "M"
+      ],
+      "keywords": [
+        "indicatori",
+        "monitoraggio",
+        "warning"
+      ],
+      "links": [
+        "dall-evento-all-indicatore",
+        "un-indicatore-non-e-una-previsione",
+        "analisi-intelligence-basata-su-indicatori"
+      ]
+    },
+    "alpha-intelligence-vi-raccontiamo-che-cose": {
+      "areas": [
+        "F"
+      ],
+      "keywords": [
+        "ciclo",
+        "discipline",
+        "fonti"
+      ],
+      "links": [
+        "alpha-sistema-informativo-nazionale",
+        "linkedin-osint-sfatiamo-il-mito",
+        "analytica-intelligence-servizi-sistema-informativo-nazionale"
+      ]
+    },
+    "alpha-sistema-informativo-nazionale": {
+      "areas": [
+        "F"
+      ],
+      "keywords": [
+        "sistema italiano",
+        "istituzioni"
+      ],
+      "links": [
+        "analytica-intelligence-servizi-sistema-informativo-nazionale",
+        "alpha-intelligence-vi-raccontiamo-che-cose"
+      ]
+    },
+    "alpha-teorema-bayes-analisi-intelligence": {
+      "areas": [
+        "M",
+        "C"
+      ],
+      "keywords": [
+        "Bayes",
+        "probabilità",
+        "ipotesi"
+      ],
+      "links": [
+        "alpha-ach-analisi-ipotesi-concorrenti",
+        "pensiero-critico-analisi-intelligence",
+        "ach-e-intelligenza-artificiale"
+      ]
+    },
+    "analisi-intelligence-basata-su-indicatori": {
+      "areas": [
+        "W",
+        "M"
+      ],
+      "keywords": [
+        "indicatori",
+        "monitoraggio",
+        "warning"
+      ],
+      "links": [
+        "alpha-indicator-based-analysis",
+        "un-segnale-debole-non-e-ancora-un-warning",
+        "un-indicatore-non-e-una-previsione"
+      ]
+    },
+    "analisi-intelligence-tra-arte-e-scienza": {
+      "areas": [
+        "F",
+        "M",
+        "C"
+      ],
+      "keywords": [
+        "giudizio",
+        "metodo",
+        "professione"
+      ],
+      "links": [
+        "aiaig-nota-metodologica",
+        "pensiero-critico-analisi-intelligence"
+      ]
+    },
+    "analytica-ach-venezuela-crisis": {
+      "areas": [
+        "M"
+      ],
+      "keywords": [
+        "ACH",
+        "ipotesi",
+        "Venezuela"
+      ],
+      "links": [
+        "alpha-ach-analisi-ipotesi-concorrenti",
+        "alpha-teorema-bayes-analisi-intelligence",
+        "ach-e-intelligenza-artificiale"
+      ]
+    },
+    "analytica-analisi-previsionale-covid-19": {
+      "areas": [
+        "W",
+        "P"
+      ],
+      "keywords": [
+        "scenari",
+        "anticipazione",
+        "COVID-19"
+      ],
+      "links": [
+        "dall-evento-all-indicatore",
+        "sindrome-di-cassandra-geopolitica-intelligence",
+        "un-segnale-debole-non-e-ancora-un-warning"
+      ]
+    },
+    "analytica-intelligence-servizi-sistema-informativo-nazionale": {
+      "areas": [
+        "F"
+      ],
+      "keywords": [
+        "sistema italiano",
+        "ciclo",
+        "istituzioni"
+      ],
+      "links": [
+        "alpha-sistema-informativo-nazionale",
+        "il-dato-non-e-ancora-intelligence",
+        "alpha-intelligence-vi-raccontiamo-che-cose"
+      ]
+    },
+    "cogint-intelligence-cognitiva-fattore-umano": {
+      "areas": [
+        "C",
+        "O",
+        "I"
+      ],
+      "keywords": [
+        "COGINT",
+        "giudizio",
+        "guerra cognitiva"
+      ],
+      "links": [
+        "dalla-guerra-cognitiva-alla-contro-osint",
+        "fermati-sette-passaggi-per-difendere-il-pensiero-critico-nell-era-dell-intelligenza-artificiale"
+      ]
+    },
+    "contro-osint-la-nuova-frontiera-della-deception": {
+      "areas": [
+        "O",
+        "C"
+      ],
+      "keywords": [
+        "contro-OSINT",
+        "deception",
+        "fonti"
+      ],
+      "links": [
+        "dalla-guerra-cognitiva-alla-contro-osint",
+        "linkedin-osint-sfatiamo-il-mito",
+        "linkedin-osint-bias-tecnologici"
+      ]
+    },
+    "dall-evento-all-indicatore": {
+      "areas": [
+        "W",
+        "M"
+      ],
+      "keywords": [
+        "indicatori",
+        "scenari",
+        "Mar Rosso"
+      ],
+      "links": [
+        "un-indicatore-non-e-una-previsione",
+        "analisi-intelligence-basata-su-indicatori",
+        "alpha-indicator-based-analysis"
+      ]
+    },
+    "dalla-guerra-cognitiva-alla-contro-osint": {
+      "areas": [
+        "O",
+        "C"
+      ],
+      "keywords": [
+        "contro-OSINT",
+        "deception",
+        "guerra cognitiva"
+      ],
+      "links": [
+        "contro-osint-la-nuova-frontiera-della-deception",
+        "cogint-intelligence-cognitiva-fattore-umano",
+        "linkedin-osint-bias-tecnologici"
+      ]
+    },
+    "fermati-sette-passaggi-per-difendere-il-pensiero-critico-nell-era-dell-intelligenza-artificiale": {
+      "areas": [
+        "C",
+        "I"
+      ],
+      "keywords": [
+        "pensiero critico",
+        "IA",
+        "FERMATI"
+      ],
+      "links": [
+        "pensiero-critico-analisi-intelligence",
+        "ach-e-intelligenza-artificiale",
+        "cogint-intelligence-cognitiva-fattore-umano"
+      ]
+    },
+    "formare-analisti-sotto-pressione": {
+      "areas": [
+        "D",
+        "M"
+      ],
+      "keywords": [
+        "simulazione",
+        "competenze",
+        "SAT"
+      ],
+      "links": [
+        "formare-l-analista-del-2030",
+        "alpha-ach-analisi-ipotesi-concorrenti",
+        "linkedin-crescere-analista-intelligence"
+      ]
+    },
+    "formare-l-analista-del-2030": {
+      "areas": [
+        "D",
+        "I",
+        "C"
+      ],
+      "keywords": [
+        "competenze",
+        "IA",
+        "giudizio"
+      ],
+      "links": [
+        "formare-analisti-sotto-pressione",
+        "linkedin-intelligenza-artificiale-analisi-informazioni",
+        "linkedin-crescere-analista-intelligence"
+      ]
+    },
+    "il-dato-non-e-ancora-intelligence": {
+      "areas": [
+        "P",
+        "F",
+        "M"
+      ],
+      "keywords": [
+        "decisione",
+        "ciclo",
+        "giudizio"
+      ],
+      "links": [
+        "l-intelligence-comincia-con-una-domanda-non-con-una-ricerca",
+        "linkedin-imperativo-strategico-corporate-intelligence",
+        "linkedin-scrittura-intelligence"
+      ]
+    },
+    "l-intelligence-comincia-con-una-domanda-non-con-una-ricerca": {
+      "areas": [
+        "P",
+        "M",
+        "F"
+      ],
+      "keywords": [
+        "requisiti",
+        "decisione",
+        "pianificazione"
+      ],
+      "links": [
+        "aiaig-nota-metodologica",
+        "il-dato-non-e-ancora-intelligence",
+        "linkedin-imperativo-strategico-corporate-intelligence"
+      ]
+    },
+    "linkedin-crescere-analista-intelligence": {
+      "areas": [
+        "D"
+      ],
+      "keywords": [
+        "competenze",
+        "professione"
+      ],
+      "links": [
+        "linkedin-formazione-analista-intelligence",
+        "linkedin-formazione-analisti-dialogo-irene-piccolo",
+        "formare-analisti-sotto-pressione"
+      ]
+    },
+    "linkedin-formazione-analista-intelligence": {
+      "areas": [
+        "D"
+      ],
+      "keywords": [
+        "formazione continua",
+        "competenze"
+      ],
+      "links": [
+        "linkedin-crescere-analista-intelligence",
+        "formare-analisti-sotto-pressione",
+        "formare-l-analista-del-2030"
+      ]
+    },
+    "linkedin-formazione-analisti-dialogo-irene-piccolo": {
+      "areas": [
+        "D"
+      ],
+      "keywords": [
+        "formazione continua",
+        "professione"
+      ],
+      "links": [
+        "linkedin-formazione-analista-intelligence",
+        "formare-l-analista-del-2030",
+        "linkedin-crescere-analista-intelligence"
+      ]
+    },
+    "linkedin-imperativo-strategico-corporate-intelligence": {
+      "areas": [
+        "P",
+        "F"
+      ],
+      "keywords": [
+        "decisione",
+        "impresa",
+        "organizzazione"
+      ],
+      "links": [
+        "il-dato-non-e-ancora-intelligence",
+        "linkedin-kpi-rigore-analitico",
+        "l-intelligence-comincia-con-una-domanda-non-con-una-ricerca"
+      ]
+    },
+    "linkedin-intelligenza-artificiale-analisi-informazioni": {
+      "areas": [
+        "I",
+        "C"
+      ],
+      "keywords": [
+        "IA",
+        "delega",
+        "giudizio"
+      ],
+      "links": [
+        "ach-e-intelligenza-artificiale",
+        "fermati-sette-passaggi-per-difendere-il-pensiero-critico-nell-era-dell-intelligenza-artificiale",
+        "formare-l-analista-del-2030"
+      ]
+    },
+    "linkedin-kpi-rigore-analitico": {
+      "areas": [
+        "P",
+        "M"
+      ],
+      "keywords": [
+        "KPI",
+        "rigore",
+        "qualità"
+      ],
+      "links": [
+        "linkedin-rigore-analitico-intelligence",
+        "linkedin-imperativo-strategico-corporate-intelligence",
+        "linkedin-scrittura-intelligence"
+      ]
+    },
+    "linkedin-osint-bias-tecnologici": {
+      "areas": [
+        "O",
+        "C"
+      ],
+      "keywords": [
+        "OSINT",
+        "bias",
+        "fonti"
+      ],
+      "links": [
+        "linkedin-osint-sfatiamo-il-mito",
+        "contro-osint-la-nuova-frontiera-della-deception",
+        "dalla-guerra-cognitiva-alla-contro-osint"
+      ]
+    },
+    "linkedin-osint-sfatiamo-il-mito": {
+      "areas": [
+        "O",
+        "F"
+      ],
+      "keywords": [
+        "OSINT",
+        "fonti",
+        "discipline"
+      ],
+      "links": [
+        "linkedin-osint-bias-tecnologici",
+        "alpha-intelligence-vi-raccontiamo-che-cose",
+        "contro-osint-la-nuova-frontiera-della-deception"
+      ]
+    },
+    "linkedin-rigore-analitico-intelligence": {
+      "areas": [
+        "M",
+        "P"
+      ],
+      "keywords": [
+        "rigore",
+        "qualità",
+        "metodo"
+      ],
+      "links": [
+        "linkedin-kpi-rigore-analitico",
+        "linkedin-scrittura-intelligence",
+        "aiaig-nota-metodologica"
+      ]
+    },
+    "linkedin-scrittura-intelligence": {
+      "areas": [
+        "P",
+        "D"
+      ],
+      "keywords": [
+        "scrittura",
+        "decisione",
+        "qualità"
+      ],
+      "links": [
+        "l-intelligence-comincia-con-una-domanda-non-con-una-ricerca",
+        "linkedin-rigore-analitico-intelligence",
+        "il-dato-non-e-ancora-intelligence"
+      ]
+    },
+    "pensiero-critico-analisi-intelligence": {
+      "areas": [
+        "C",
+        "M"
+      ],
+      "keywords": [
+        "pensiero critico",
+        "giudizio",
+        "bias"
+      ],
+      "links": [
+        "fermati-sette-passaggi-per-difendere-il-pensiero-critico-nell-era-dell-intelligenza-artificiale",
+        "analisi-intelligence-tra-arte-e-scienza",
+        "cogint-intelligence-cognitiva-fattore-umano"
+      ]
+    },
+    "quando-intelligence-fallisce": {
+      "areas": [
+        "C",
+        "E",
+        "P"
+      ],
+      "keywords": [
+        "bias",
+        "pressioni",
+        "fallimento"
+      ],
+      "links": [
+        "aiaig-intelligence-compiacente",
+        "sindrome-di-cassandra-geopolitica-intelligence",
+        "pensiero-critico-analisi-intelligence"
+      ]
+    },
+    "regola-chatham-house-intelligence": {
+      "areas": [
+        "E",
+        "P"
+      ],
+      "keywords": [
+        "fiducia",
+        "non attribuzione",
+        "fonti"
+      ],
+      "links": [
+        "aiaig-intelligence-compiacente",
+        "linkedin-scrittura-intelligence"
+      ]
+    },
+    "sindrome-di-cassandra-geopolitica-intelligence": {
+      "areas": [
+        "W",
+        "P",
+        "C"
+      ],
+      "keywords": [
+        "warning",
+        "fallimento",
+        "Ceuta"
+      ],
+      "links": [
+        "un-segnale-debole-non-e-ancora-un-warning",
+        "quando-intelligence-fallisce",
+        "alpha-indicator-based-analysis"
+      ]
+    },
+    "un-indicatore-non-e-una-previsione": {
+      "areas": [
+        "W",
+        "M"
+      ],
+      "keywords": [
+        "indicatori",
+        "warning",
+        "scenari"
+      ],
+      "links": [
+        "dall-evento-all-indicatore",
+        "un-segnale-debole-non-e-ancora-un-warning",
+        "alpha-indicator-based-analysis"
+      ]
+    },
+    "un-segnale-debole-non-e-ancora-un-warning": {
+      "areas": [
+        "W",
+        "P"
+      ],
+      "keywords": [
+        "warning",
+        "segnali deboli",
+        "anticipazione"
+      ],
+      "links": [
+        "analytica-analisi-previsionale-covid-19",
+        "sindrome-di-cassandra-geopolitica-intelligence",
+        "alpha-indicator-based-analysis"
+      ]
+    }
+  }
+}

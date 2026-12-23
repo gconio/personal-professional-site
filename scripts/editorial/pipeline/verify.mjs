@@ -44,7 +44,7 @@ year: ${Number(data.visibleFrom.slice(0, 4))}
 visibleFrom: ${yaml(data.visibleFrom)}
 publisher: "Giovanni Conio - Lab4Int"
 cover: ${yaml(cover)}
-theme: ${yaml(data.theme)}
+theme: ${yaml(data.theme)}${data.readingPlan === undefined ? "" : "\nreadingPlan: " + JSON.stringify(data.readingPlan)}
 pdfUrl: ${yaml(pdfUrl)}
 link: ${yaml(pdfUrl)}
 sourceStatus: "PDF consultabile e scaricabile"
