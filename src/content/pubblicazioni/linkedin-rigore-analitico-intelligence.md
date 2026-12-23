@@ -1,6 +1,6 @@
 ---
 title: "Il rigore analitico nell’intelligence"
-description: "Articolo sul rigore analitico come pilastro della qualità e della credibilità dei prodotti intelligence, con attenzione a logica, obiettività, processi, cultura analitica e tecnologia."
+description: "Come si riconosce un’analisi rigorosa? L’articolo mette in relazione logica, obiettività, cultura professionale e tecnologia con la credibilità del prodotto finale."
 year: 2025
 type: "Articolo LinkedIn"
 publisher: "LinkedIn"

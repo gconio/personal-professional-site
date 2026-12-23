@@ -1,10 +1,10 @@
 ---
 title: "L’importanza della formazione nella professione di analista intelligence"
-description: "Articolo sul ruolo della formazione continua nella professione dell’analista intelligence e sui criteri per scegliere un percorso formativo realmente adeguato."
+description: "Come scegliere un percorso formativo adatto al proprio ruolo? L’articolo esamina i criteri di scelta e la funzione dell’aggiornamento continuo nella professione di analista."
 year: 2023
 type: "Articolo LinkedIn"
 publisher: "LinkedIn"
-theme: "Formazione dell’analista"
+theme: "Formazione continua dell’analista"
 sourceStatus: "Pubblicato su LinkedIn; copia PDF disponibile in download locale."
 cover: "/images/publications/linkedin/formazione-analista-intelligence-cover.png"
 pdfUrl: "/docs/pubblicazioni/linkedin/formazione-analista-intelligence.pdf"

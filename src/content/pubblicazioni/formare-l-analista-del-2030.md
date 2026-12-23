@@ -1,6 +1,6 @@
 ---
 title: "FORMARE L’ANALISTA DEL 2030"
-description: "Nell’era dell’intelligenza artificiale, insegnare strumenti non basta: occorre insegnare a governare il ragionamento."
+description: "Quali competenze servono a chi lavorerà con l’intelligenza artificiale? L’articolo propone di mettere il controllo del ragionamento al centro della formazione degli analisti."
 type: "Articolo online / contributo online"
 year: 2026
 visibleFrom: "2026-11-22"
@@ -18,6 +18,8 @@ tags:
   - intelligence analysis
   - metodologia intelligence
   - Lab4Int
+  - "intelligenza artificiale"
+  - "giudizio analitico"
 featured: true
 order: 0
 ---

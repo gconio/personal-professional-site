@@ -1,11 +1,11 @@
 ---
 title: "Dalla lezione frontale alla crisi simulata: formare analisti sotto pressione"
-description: "Un contributo dedicato alla formazione intelligence come addestramento al giudizio: dal ruolo della lezione frontale al valore delle simulazioni di crisi, delle Structured Analytic Techniques e di ambienti dinamici come SimInt per formare analisti sotto pressione."
+description: "Le simulazioni di crisi allenano gli analisti a formulare giudizi sotto pressione. Il contributo esamina il ruolo delle tecniche strutturate e dell’ambiente didattico SimInt."
 type: "Articolo online / contributo online"
 year: 2026
 publisher: "Giovanni Conio - Lab4Int"
 cover: "/images/publications/articoli/formare-analisti-sotto-pressione-thumbnail.png"
-theme: "Formazione intelligence, simulazioni di crisi, Structured Analytic Techniques, SimInt, decisione sotto pressione"
+theme: "Formazione e simulazione intelligence"
 order: 0
 featured: true
 pdfUrl: "/documenti/formare-analisti-sotto-pressione.pdf"

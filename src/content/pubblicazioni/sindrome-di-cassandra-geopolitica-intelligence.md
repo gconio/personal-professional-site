@@ -1,6 +1,6 @@
 ---
 title: "La sindrome di Cassandra nell’intelligence: quando vedere non basta"
-description: "La sindrome di Cassandra offre una chiave di lettura dei fallimenti dell’intelligence warning: segnali disponibili e comunicati che non riescono a produrre una decisione."
+description: "Perché un’allerta comunicata in tempo può restare senza seguito? La sindrome di Cassandra aiuta a esaminare la distanza tra riconoscimento del rischio e decisione."
 type: "Articolo online / contributo online"
 year: 2026
 visibleFrom: "2026-09-10"
@@ -18,6 +18,7 @@ tags:
   - intelligence analysis
   - metodologia intelligence
   - Lab4Int
+  - "sindrome di Cassandra"
 featured: true
 order: 0
 ---

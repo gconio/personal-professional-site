@@ -1,10 +1,10 @@
 ---
 title: "L’importanza della scrittura nell’intelligence"
-description: "Articolo sul ruolo della scrittura come competenza fondamentale per trasformare analisi e valutazioni in prodotti intelligence chiari, concisi e utili al decisore."
+description: "La scrittura incide sull’utilità dell’analisi per il decisore. L’articolo esamina come comunicare valutazioni complesse in modo chiaro e conciso."
 year: 2025
 type: "Articolo LinkedIn"
 publisher: "LinkedIn"
-theme: "Intelligence writing"
+theme: "Scrittura per il decisore"
 sourceStatus: "Pubblicato su LinkedIn; copia PDF disponibile in download locale."
 cover: "/images/publications/linkedin/scrittura-intelligence-cover.png"
 pdfUrl: "/docs/pubblicazioni/linkedin/scrittura-intelligence.pdf"

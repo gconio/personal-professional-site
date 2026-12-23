@@ -1,6 +1,6 @@
 ---
 title: "FERMATI - Sette passaggi per difendere il pensiero critico nell'era dell'intelligenza artificiale"
-description: "Dalla sicurezza cognitiva all'analisi intelligence: una proposta metodologica per riconoscere le influenze informative, valutare le evidenze e preservare l'autonomia di giudizio."
+description: "Il metodo FERMATI propone sette passaggi per riconoscere le influenze informative, valutare le evidenze e preservare l’autonomia di giudizio quando si usa l’IA."
 type: "Articolo online / contributo online"
 year: 2026
 visibleFrom: "2026-10-17"
@@ -18,6 +18,8 @@ tags:
   - intelligence analysis
   - metodologia intelligence
   - Lab4Int
+  - "FERMATI"
+  - "pensiero critico"
 featured: true
 order: 0
 ---

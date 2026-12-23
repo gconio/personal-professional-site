@@ -1,14 +1,18 @@
 ---
 title: "Intelligence? Vi raccontiamo che cos’è"
-description: "Paper introduttivo sui significati del termine intelligence, sul ciclo informativo e sulle principali discipline intelligence."
+description: "Che cosa si intende per intelligence? Una guida ai diversi significati del termine, alle fasi del ciclo informativo e alle principali discipline di raccolta."
 year: 2017
 type: "Paper"
 publisher: "The Alpha Institute of Geopolitics and Intelligence"
-theme: "Fondamenti intelligence"
+theme: "Fondamenti di intelligence"
 cover: "/images/publications/alpha/intelligence-vi-raccontiamo-che-cose-cover.png"
 pdfUrl: "/docs/pubblicazioni/alpha/intelligence-vi-raccontiamo-che-cose-conio.pdf"
 featured: false
 order: 6
+tags:
+  - "ciclo intelligence"
+  - "fonti"
+  - "discipline di raccolta"
 ---
 
 ## Descrizione

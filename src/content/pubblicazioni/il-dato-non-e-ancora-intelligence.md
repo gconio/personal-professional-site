@@ -1,12 +1,12 @@
 ---
 title: "IL DATO NON È ANCORA INTELLIGENCE"
-description: "Perché la superiorità informativa non garantisce un vantaggio decisionale"
+description: "Disporre di più dati non garantisce decisioni migliori. L’articolo segue il passaggio dal dato alla conoscenza e mostra perché la rilevanza dipende dalla decisione da prendere."
 type: "Articolo online / contributo online"
 year: 2026
 visibleFrom: "2026-11-06"
 publisher: "Giovanni Conio - Lab4Int"
 cover: "/images/publications/articoli/il-dato-non-e-ancora-intelligence-thumbnail.png"
-theme: "Structured Analytic Techniques (SATs)"
+theme: "Dati e supporto alle decisioni"
 pdfUrl: "/documenti/il-dato-non-e-ancora-intelligence.pdf"
 link: "/documenti/il-dato-non-e-ancora-intelligence.pdf"
 sourceStatus: "PDF consultabile e scaricabile"
@@ -18,6 +18,8 @@ tags:
   - intelligence analysis
   - metodologia intelligence
   - Lab4Int
+  - "rilevanza"
+  - "supporto alle decisioni"
 featured: true
 order: 0
 ---

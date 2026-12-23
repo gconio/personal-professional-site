@@ -1,6 +1,6 @@
 ---
 title: "OSINT e bias tecnologici"
-description: "Articolo sulle implicazioni dei bias tecnologici nell’OSINT e sull’esigenza di mitigare distorsioni algoritmiche, disinformazione e misinformazione nei processi di analisi."
+description: "Gli strumenti di ricerca possono condizionare ciò che l’analista trova. L’articolo esamina i bias algoritmici nell’OSINT e i rischi legati alle informazioni false o fuorvianti."
 year: 2025
 type: "Articolo LinkedIn"
 publisher: "LinkedIn"

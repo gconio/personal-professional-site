@@ -1,12 +1,12 @@
 ---
 title: "L'INTELLIGENCE COMINCIA CON UNA DOMANDA, NON CON UNA RICERCA"
-description: "Dalle esigenze del decisore alla formulazione degli Intelligence Requirements: perché la qualità dell'analisi dipende anche dalla qualità delle domande che la orientano."
+description: "Come tradurre un’esigenza del decisore in una domanda di intelligence? L’articolo segue la formulazione dei requisiti informativi che orientano la ricerca e l’analisi."
 type: "Articolo online / contributo online"
 year: 2026
 visibleFrom: "2026-12-02"
 publisher: "Giovanni Conio - Lab4Int"
 cover: "/images/publications/articoli/l-intelligence-comincia-con-una-domanda-non-con-una-ricerca-thumbnail.png"
-theme: "Structured Analytic Techniques (SATs)"
+theme: "Requisiti informativi e pianificazione"
 pdfUrl: "/documenti/l-intelligence-comincia-con-una-domanda-non-con-una-ricerca.pdf"
 link: "/documenti/l-intelligence-comincia-con-una-domanda-non-con-una-ricerca.pdf"
 sourceStatus: "PDF consultabile e scaricabile"
@@ -18,6 +18,8 @@ tags:
   - intelligence analysis
   - metodologia intelligence
   - Lab4Int
+  - "requisiti informativi"
+  - "Intelligence Requirements"
 featured: true
 order: 0
 ---

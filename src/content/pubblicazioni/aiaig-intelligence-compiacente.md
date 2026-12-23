@@ -1,10 +1,10 @@
 ---
 title: "Implicazioni etiche di una “intelligence compiacente”"
-description: "Riflessione sulle pressioni che possono condizionare il lavoro dell’analista, sulla politicizzazione dell’intelligence e sui principi etico-professionali necessari per preservare obiettività, trasparenza e credibilità del prodotto informativo."
+description: "Le aspettative del decisore possono condizionare il giudizio dell’analista. Il contributo esamina le pressioni politiche e le responsabilità professionali di chi produce intelligence."
 year: 2021
 type: "Contributo dottrinale"
 publisher: "Associazione Italiana Analisti di Intelligence e Geopolitica"
-theme: "Etica dell’analisi intelligence"
+theme: "Etica e indipendenza dell’analista"
 sourceStatus: "Pubblicato sul sito AIAIG; disponibile anche in download locale."
 license: "CC BY-NC-ND 4.0"
 cover: "/images/publications/aiaig/implicazioni-etiche-intelligence-compiacente.png"
@@ -12,6 +12,10 @@ link: "https://aiaig.it/wp/wp-content/uploads/2022/01/1_22_Conio_Etica.pdf"
 pdfUrl: "/docs/pubblicazioni/aiaig/implicazioni-etiche-intelligence-compiacente.pdf"
 featured: true
 order: 13
+tags:
+  - "etica"
+  - "indipendenza"
+  - "politicizzazione"
 ---
 
 Il paper affronta il tema dell’**analisi compiacente** — o *intelligence to please* — intesa come prodotto informativo costruito per soddisfare una necessità del decisore anziché rappresentare in modo oggettivo le risultanze dell’analisi.

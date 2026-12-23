@@ -1,14 +1,18 @@
 ---
 title: "Il pensiero critico nell’analisi intelligence"
-description: "Paper dedicato al ruolo del critical thinking nei processi di analisi intelligence."
+description: "Il pensiero critico aiuta l’analista a interrogare le fonti, mettere alla prova le ipotesi e riconoscere preconcetti e fallacie argomentative."
 year: 2018
 type: "Paper"
 publisher: "Sistema di Informazione per la Sicurezza della Repubblica"
 cover: "/images/publications/sisr/logo-sisr-thumbnail.png"
-theme: "Critical thinking"
+theme: "Pensiero critico"
 link: "https://www.sicurezzanazionale.gov.it/contenuti/il-pensiero-critico-nellanalisi-intelligence"
 featured: true
 order: 2
+tags:
+  - "pensiero critico"
+  - "bias cognitivi"
+  - "fallacie argomentative"
 ---
 
 ## Descrizione

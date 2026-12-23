@@ -1,14 +1,18 @@
 ---
 title: "Analisi delle ipotesi in competizione (ACH) — Case study Venezuela crisis"
-description: "Paper applicativo dedicato all’Analysis of Competing Hypotheses, con case study sulla crisi venezuelana del 2019."
+description: "La crisi venezuelana del 2019 offre un caso concreto per applicare la tecnica ACH e confrontare ipotesi concorrenti sulle possibili evoluzioni della crisi."
 year: 2020
 type: "Paper"
 publisher: "Analytica for Intelligence and Security Studies"
-theme: "Analysis of Competing Hypotheses"
+theme: "Analisi delle ipotesi concorrenti (ACH)"
 cover: "/images/publications/analytica/ach-ipotesi-competizione-venezuela-cover.png"
 pdfUrl: "/docs/pubblicazioni/analytica/ach-ipotesi-competizione-venezuela-conio.pdf"
 featured: false
 order: 11
+tags:
+  - "ACH"
+  - "ipotesi concorrenti"
+  - "Venezuela"
 ---
 
 ## Descrizione

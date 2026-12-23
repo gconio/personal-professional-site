@@ -1,11 +1,11 @@
 ---
 title: "Contro-OSINT: la nuova frontiera dell’inganno"
-description: "Un contributo dedicato alla contro-OSINT come nuova dimensione della deception: fonti aperte manipolate, segnali falsi, bias cognitivi, valutazione delle fonti, ACH, indicatori di manipolazione e cultura intelligence."
+description: "Una fonte aperta può essere costruita per ingannare l’analista. L’articolo esamina falsi segnali, bias cognitivi e impiego dell’ACH per riconoscere la manipolazione."
 type: "Articolo online / contributo online"
 year: 2026
 publisher: "Giovanni Conio - Lab4Int"
 cover: "/images/publications/articoli/contro-osint-la-nuova-frontiera-della-deception-thumbnail.png"
-theme: "Contro-OSINT, deception, OSINT, fonti aperte, bias cognitivi, ACH, indicatori, cultura intelligence"
+theme: "Contro-OSINT e inganno informativo"
 order: 0
 featured: true
 pdfUrl: "/documenti/contro-osint-la-nuova-frontiera-della-deception.pdf"

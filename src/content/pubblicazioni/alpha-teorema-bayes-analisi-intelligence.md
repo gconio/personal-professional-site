@@ -1,14 +1,18 @@
 ---
 title: "Il teorema di Bayes e l’analisi intelligence"
-description: "Paper sull’impiego del teorema di Bayes per quantificare giudizi, aggiornare ipotesi e sostenere valutazioni intelligence."
+description: "Come cambia la probabilità di un’ipotesi alla luce di nuove informazioni? Il paper illustra l’impiego del teorema di Bayes nel giudizio analitico."
 year: 2019
 type: "Paper"
 publisher: "The Alpha Institute of Geopolitics and Intelligence"
-theme: "Analisi bayesana"
+theme: "Analisi bayesiana"
 cover: "/images/publications/alpha/teorema-bayes-analisi-intelligence-cover.png"
 pdfUrl: "/docs/pubblicazioni/alpha/teorema-bayes-analisi-intelligence-conio.pdf"
 featured: false
 order: 9
+tags:
+  - "teorema di Bayes"
+  - "probabilità"
+  - "ipotesi"
 ---
 
 ## Descrizione

@@ -1,14 +1,18 @@
 ---
 title: "ACH — Analisi delle ipotesi concorrenti"
-description: "Paper dedicato alla tecnica Analysis of Competing Hypotheses come strumento per valutare ipotesi alternative e mitigare bias cognitivi."
+description: "La tecnica ACH di Richards J. Heuer mette a confronto ipotesi alternative e aiuta l’analista a riconoscere i limiti del proprio giudizio."
 year: 2017
 type: "Paper"
 publisher: "The Alpha Institute of Geopolitics and Intelligence"
-theme: "Analysis of Competing Hypotheses"
+theme: "Analisi delle ipotesi concorrenti (ACH)"
 cover: "/images/publications/alpha/ach-analisi-ipotesi-concorrenti-cover.png"
 pdfUrl: "/docs/pubblicazioni/alpha/ach-analisi-ipotesi-concorrenti-conio.pdf"
 featured: false
 order: 8
+tags:
+  - "ACH"
+  - "ipotesi concorrenti"
+  - "bias cognitivi"
 ---
 
 ## Descrizione

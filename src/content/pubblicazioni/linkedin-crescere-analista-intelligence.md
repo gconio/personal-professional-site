@@ -1,6 +1,6 @@
 ---
 title: "Crescere come analista di intelligence"
-description: "Articolo sul percorso formativo e sulle competenze essenziali necessarie per sviluppare un profilo professionale di analista intelligence, anche nel settore privato."
+description: "Quali competenze costruire per diventare analista di intelligence? L’articolo esamina le tappe della crescita professionale, anche nel settore privato."
 year: 2024
 type: "Articolo LinkedIn"
 publisher: "LinkedIn"

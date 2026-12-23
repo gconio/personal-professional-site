@@ -1,12 +1,12 @@
 ---
 title: "Quando l’intelligence fallisce: informazioni, bias e coraggio analitico"
-description: "Un contributo dedicato al fallimento dell’intelligence come problema metodologico, organizzativo e umano: dall’eccesso informativo ai bias cognitivi, dal rapporto con il decisore al valore delle tecniche analitiche strutturate."
+description: "Dal dialogo con Alessandro Vivaldi emerge come eccesso di informazioni, bias e pressioni organizzative possano compromettere il giudizio e il confronto con il decisore."
 type: "Articolo online / contributo online"
 year: 2026
 visibleFrom: "2026-06-13"
 publisher: "Giovanni Conio - Lab4Int"
 cover: "/images/publications/articoli/quando-intelligence-fallisce-thumbnail.png"
-theme: "Intelligence analysis, fallimento intelligence, bias cognitivi, Structured Analytic Techniques, ciclo intelligence, decisione in incertezza"
+theme: "Bias e fallimenti dell’intelligence"
 order: -1
 featured: true
 pdfUrl: "/documenti/quando-intelligence-fallisce.pdf"

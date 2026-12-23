@@ -1,12 +1,12 @@
 ---
 title: "Dalla guerra cognitiva alla contro-OSINT"
-description: "Nel precedente articolo, Contro-OSINT: la nuova frontiera della deception, ho esaminato la vulnerabilità delle fonti aperte, distinguendo la deception analitica dalla disinformazione e proponendo domande, indicatori e presìdi metodologici per riconoscere un ambiente informativo manipolato."
+description: "Come si manipola il giudizio di un analista? L’articolo esamina come la contro-OSINT possa alterare la corroborazione delle fonti e quali controlli organizzativi aiutino a proteggere l’analisi."
 type: "Articolo online / contributo online"
 year: 2026
 visibleFrom: "2026-07-28"
 publisher: "Giovanni Conio - Lab4Int"
 cover: "/images/publications/articoli/dalla-guerra-cognitiva-alla-contro-osint-thumbnail.jpeg"
-theme: "Guerra cognitiva, contro-OSINT, deception, manipolazione informativa e protezione della funzione analitica"
+theme: "Guerra cognitiva e contro-OSINT"
 pdfUrl: "/documenti/dalla-guerra-cognitiva-alla-contro-osint.pdf"
 link: "/documenti/dalla-guerra-cognitiva-alla-contro-osint.pdf"
 sourceStatus: "PDF consultabile e scaricabile"

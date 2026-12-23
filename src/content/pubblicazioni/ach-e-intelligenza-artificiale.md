@@ -1,6 +1,6 @@
 ---
 title: "ACH e Intelligenza Artificiale: quali parti del ragionamento analitico possiamo delegare?"
-description: "L'AI non elimina il tradecraft. Potrebbe costringerci a renderlo più esplicito."
+description: "Come usare l’IA per formulare ipotesi e valutare evidenze nella matrice ACH? L’articolo esamina quali passaggi delegare e dove il rischio di amplificare i bias richiede il giudizio dell’analista."
 type: "Articolo online / contributo online"
 year: 2026
 visibleFrom: "2026-10-04"
@@ -19,6 +19,7 @@ tags:
   - intelligence analysis
   - metodologia intelligence
   - Lab4Int
+  - "delega"
 featured: true
 order: 0
 ---
