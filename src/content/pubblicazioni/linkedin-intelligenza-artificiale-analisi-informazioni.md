@@ -1,6 +1,6 @@
 ---
 title: "Riflessioni sull’uso dell’intelligenza artificiale nell’analisi delle informazioni"
-description: "Articolo sulle potenzialità e sui limiti dell’intelligenza artificiale applicata all’analisi delle informazioni e al ciclo intelligence."
+description: "Quali fasi del ciclo intelligence possono beneficiare dell’IA? L’articolo esamina le possibilità e i limiti degli strumenti algoritmici nell’analisi delle informazioni."
 year: 2024
 type: "Articolo LinkedIn"
 publisher: "LinkedIn"

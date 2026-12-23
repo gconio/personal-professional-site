@@ -1,6 +1,6 @@
 ---
 title: "Dall'evento all'indicatore: perché un analista non osserva fatti ma segnali"
-description: "Riflessione metodologica sul passaggio dagli eventi agli indicatori osservabili, a partire dal laboratorio ASERI sulla sicurezza marittima nel Mar Rosso e nel Bab el-Mandeb."
+description: "Il laboratorio ASERI sulla sicurezza marittima nel Mar Rosso e a Bab el-Mandeb mostra come trasformare un evento in un indicatore osservabile."
 type: "Articolo online / contributo online"
 year: 2026
 visibleFrom: "2026-07-24"

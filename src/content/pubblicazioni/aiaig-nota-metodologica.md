@@ -1,10 +1,10 @@
 ---
 title: "Nota Metodologica — Uno strumento per l’analista"
-description: "Documento metodologico dedicato alla pianificazione del lavoro analitico, alla definizione del contesto, alla scelta di fonti, metodi e strumenti, e alla tracciabilità del processo informativo."
+description: "La nota metodologica aiuta l’analista a definire il contesto, scegliere fonti e metodi e documentare le scelte compiute durante il lavoro."
 year: 2024
 type: "Contributo dottrinale"
 publisher: "Associazione Italiana Analisti di Intelligence e Geopolitica"
-theme: "Metodologia dell’analisi"
+theme: "Pianificazione dell’analisi"
 sourceStatus: "Pubblicato in ambito AIAIG; disponibile anche in download locale."
 license: "CC BY-NC-ND 4.0"
 cover: "/images/publications/aiaig/nota-metodologica-strumento-analista.png"
@@ -12,6 +12,10 @@ link: "https://aiaig.it/"
 pdfUrl: "/docs/pubblicazioni/aiaig/nota-metodologica-strumento-analista.pdf"
 featured: true
 order: 14
+tags:
+  - "pianificazione"
+  - "requisiti informativi"
+  - "tracciabilità"
 ---
 
 La **Nota Metodologica** viene proposta come strumento operativo per organizzare e documentare il lavoro dell’analista lungo le fasi del processo informativo.

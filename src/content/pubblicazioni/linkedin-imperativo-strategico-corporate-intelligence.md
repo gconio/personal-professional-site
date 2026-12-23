@@ -1,6 +1,6 @@
 ---
 title: "Imperativo strategico — strutturare una funzione di Corporate Intelligence efficace"
-description: "Articolo LinkedIn dedicato alla costruzione di una funzione di Corporate Intelligence capace di trasformare dati e informazioni in supporto strategico per il management."
+description: "Come organizzare la Corporate Intelligence in azienda? L’articolo esamina il passaggio dalle informazioni raccolte al supporto alle decisioni strategiche del management."
 year: 2025
 type: "Articolo LinkedIn"
 publisher: "LinkedIn"

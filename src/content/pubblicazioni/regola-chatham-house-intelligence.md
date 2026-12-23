@@ -1,17 +1,21 @@
 ---
 title: "La regola di Chatham House e l’intelligence"
-description: "Un approfondimento sul valore della Regola di Chatham House nei contesti intelligence: non attribuzione, fiducia informativa, protezione degli interlocutori e uso metodologicamente corretto delle informazioni raccolte in ambienti riservati."
+description: "La regola di Chatham House consente di usare le informazioni raccolte senza attribuirle agli interlocutori. Il contributo esamina come tutelare la fiducia nei confronti riservati."
 type: "Articolo online / contributo online"
 year: 2026
 publisher: "Giovanni Conio - Lab4Int"
 cover: "/images/publications/articoli/regola-chatham-house-intelligence-thumbnail.png"
-theme: "Intelligence analysis, Chatham House Rule, non attribuzione, fiducia informativa"
+theme: "Non attribuzione e fiducia informativa"
 order: 1
 featured: true
 pdfUrl: "/documenti/regola-chatham-house-intelligence.pdf"
 link: "/documenti/regola-chatham-house-intelligence.pdf"
 sourceStatus: "PDF consultabile e scaricabile"
 license: "Tutti i diritti riservati"
+tags:
+  - "Chatham House Rule"
+  - "non attribuzione"
+  - "fiducia"
 ---
 
 ## Descrizione

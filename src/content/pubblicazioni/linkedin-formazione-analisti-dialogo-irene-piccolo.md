@@ -1,10 +1,10 @@
 ---
 title: "La formazione degli analisti — dialogo con Irene Piccolo"
-description: "Articolo pubblicato su LinkedIn a seguito dell’evento AIAIG del 19 settembre a Roma, dedicato alla formazione dell’analista intelligence e geopolitico."
+description: "Dal dialogo con Irene Piccolo all’evento AIAIG di Roma emergono alcune questioni sulla preparazione degli analisti di intelligence e geopolitica e sugli standard professionali."
 year: 2025
 type: "Articolo LinkedIn"
 publisher: "LinkedIn"
-theme: "Formazione dell’analista intelligence"
+theme: "Formazione e standard professionali"
 sourceStatus: "Pubblicato su LinkedIn il 25 settembre 2025; copia PDF disponibile in download locale."
 cover: "/images/publications/linkedin/formazione-analisti-dialogo-irene-piccolo-cover.png"
 pdfUrl: "/docs/pubblicazioni/linkedin/formazione-analisti-dialogo-irene-piccolo.pdf"

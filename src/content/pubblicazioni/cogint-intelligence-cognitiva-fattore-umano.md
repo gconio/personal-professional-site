@@ -1,11 +1,11 @@
 ---
 title: "COGINT: nuova frontiera dell’intelligence o ritorno al fattore umano?"
-description: "Riflessione critica sulla Cognitive Intelligence come possibile disciplina emergente: decision-making, cognitive warfare, OSINT, AI, bias, indicatori e fattore umano nell’intelligence contemporanea."
+description: "La Cognitive Intelligence è una disciplina autonoma? Il contributo esamina il ruolo del fattore umano nelle decisioni, dalla guerra cognitiva all’uso dell’IA e delle fonti aperte."
 type: "Articolo online / contributo online"
 year: 2026
 publisher: "Giovanni Conio - Lab4Int"
 cover: "/images/publications/articoli/cogint-intelligence-cognitiva-fattore-umano-thumbnail.png"
-theme: "COGINT, intelligence cognitiva, cognitive warfare, fattore umano, OSINT, AI, bias, indicatori"
+theme: "Intelligence cognitiva e fattore umano"
 tags: ["COGINT", "intelligence cognitiva", "cognitive warfare", "OSINT", "AI", "bias", "indicator based analysis", "fattore umano"]
 order: 0
 featured: true

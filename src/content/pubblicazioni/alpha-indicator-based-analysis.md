@@ -1,14 +1,18 @@
 ---
 title: "Indicator Based Analysis — Una metodologia di analisi intelligence"
-description: "Paper sull’analisi basata su indicatori come metodologia di warning, monitoraggio e valutazione anticipatoria."
+description: "Come costruire una lista di indicatori quando le informazioni sono incomplete? Il paper collega le condizioni osservabili agli scenari da monitorare per anticipare le sorprese."
 year: 2017
 type: "Paper"
 publisher: "The Alpha Institute of Geopolitics and Intelligence"
-theme: "Indicator analysis"
+theme: "Analisi basata su indicatori"
 cover: "/images/publications/alpha/indicator-based-analysis-cover.png"
 pdfUrl: "/docs/pubblicazioni/alpha/indicator-based-analysis-conio.pdf"
 featured: false
 order: 7
+tags:
+  - "indicatori"
+  - "monitoraggio"
+  - "warning"
 ---
 
 ## Descrizione

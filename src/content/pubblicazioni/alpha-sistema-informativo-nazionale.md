@@ -1,14 +1,18 @@
 ---
 title: "Il sistema informativo nazionale"
-description: "Paper dedicato al Sistema di Informazione per la Sicurezza della Repubblica, ai suoi organi e al raccordo tecnico-militare con il RIS."
+description: "Il paper presenta gli organi del Sistema di Informazione per la Sicurezza della Repubblica e il raccordo tecnico-militare con il RIS."
 year: 2017
 type: "Paper"
 publisher: "The Alpha Institute of Geopolitics and Intelligence"
-theme: "Sistema intelligence nazionale"
+theme: "Sistema italiano di intelligence"
 cover: "/images/publications/alpha/sistema-informativo-nazionale-cover.png"
 pdfUrl: "/docs/pubblicazioni/alpha/sistema-informativo-nazionale-conio.pdf"
 featured: false
 order: 5
+tags:
+  - "sicurezza nazionale"
+  - "servizi di intelligence"
+  - "RIS"
 ---
 
 ## Descrizione

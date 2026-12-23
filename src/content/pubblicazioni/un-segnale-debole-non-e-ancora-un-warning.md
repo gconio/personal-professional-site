@@ -1,6 +1,6 @@
 ---
 title: "Un segnale debole non è ancora un warning"
-description: "Dal weak signal allo strategic warning: come riconoscere il cambiamento senza trasformare ogni anomalia in un allarme"
+description: "Quando un’anomalia merita un’allerta strategica? L’articolo esamina il passaggio dal riconoscimento di un segnale debole alla valutazione del cambiamento in corso."
 type: "Articolo online / contributo online"
 year: 2026
 visibleFrom: "2026-09-22"
@@ -18,6 +18,7 @@ tags:
   - intelligence analysis
   - metodologia intelligence
   - Lab4Int
+  - "segnali deboli"
 featured: true
 order: 0
 ---

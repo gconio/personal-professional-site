@@ -1,6 +1,6 @@
 ---
 title: "OSINT — sfatiamo il mito"
-description: "Articolo dedicato alla definizione corretta di OSINT, alla distinzione rispetto alla semplice informazione da fonti aperte e alle fasi operative del ciclo OSINT."
+description: "Quando una fonte pubblica diventa intelligence? L’articolo distingue le informazioni disponibili in aperto dal prodotto analitico e ripercorre le fasi del ciclo OSINT."
 year: 2023
 type: "Articolo LinkedIn"
 publisher: "LinkedIn"

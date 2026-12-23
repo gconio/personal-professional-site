@@ -1,6 +1,6 @@
 ---
 title: "KPI — un potente strumento per monitorare il rigore analitico"
-description: "Articolo sull’impiego dei Key Performance Indicators per misurare, monitorare e migliorare il rigore analitico nei processi e nei prodotti intelligence."
+description: "Come rendere osservabile il rigore analitico? L’articolo esamina l’uso dei KPI per valutare la qualità del processo di analisi e dei prodotti che ne derivano."
 year: 2025
 type: "Articolo LinkedIn"
 publisher: "LinkedIn"

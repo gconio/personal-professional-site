@@ -1,14 +1,18 @@
 ---
 title: "Intelligence e servizi — Il sistema informativo nazionale"
-description: "Paper introduttivo dedicato al concetto di intelligence, al ciclo informativo e all’assetto del Sistema di Informazione per la Sicurezza della Repubblica."
+description: "Il ciclo informativo offre un punto di partenza per comprendere il ruolo dei servizi e l’organizzazione del sistema italiano di intelligence."
 year: 2020
 type: "Paper"
 publisher: "Analytica for Intelligence and Security Studies"
-theme: "Sistema intelligence nazionale"
+theme: "Sistema italiano di intelligence"
 cover: "/images/publications/analytica/intelligence-servizi-sistema-informativo-nazionale-cover.png"
 pdfUrl: "/docs/pubblicazioni/analytica/intelligence-servizi-sistema-informativo-nazionale-conio.pdf"
 featured: false
 order: 12
+tags:
+  - "ciclo intelligence"
+  - "sicurezza nazionale"
+  - "servizi di intelligence"
 ---
 
 ## Descrizione

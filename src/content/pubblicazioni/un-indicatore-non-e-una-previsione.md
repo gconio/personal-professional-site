@@ -1,6 +1,6 @@
 ---
 title: "Un indicatore non è una previsione"
-description: "Dal segnale al warning: come distinguere ciò che osserviamo da ciò che possiamo concludere"
+description: "Un indicatore segnala una condizione osservabile. L’articolo distingue il dato raccolto dall’inferenza sul futuro e chiarisce il passaggio dal monitoraggio all’allerta."
 type: "Articolo online / contributo online"
 year: 2026
 visibleFrom: "2026-08-21"

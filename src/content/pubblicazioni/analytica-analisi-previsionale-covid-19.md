@@ -1,6 +1,6 @@
 ---
 title: "L’analisi previsionale in epoca di COVID-19"
-description: "Paper sull’importanza dell’anticipazione strategica, dell’analisi previsionale e degli indicatori nel governo dell’incertezza in contesti di crisi."
+description: "La pandemia di COVID-19 mette alla prova la capacità di anticipare gli sviluppi di una crisi. Il paper esamina il ruolo di scenari e indicatori nelle decisioni in condizioni d’incertezza."
 year: 2020
 type: "Paper"
 publisher: "Analytica for Intelligence and Security Studies"
@@ -9,6 +9,10 @@ cover: "/images/publications/analytica/analisi-previsionale-covid-19-cover.png"
 pdfUrl: "/docs/pubblicazioni/analytica/analisi-previsionale-covid-19-conio.pdf"
 featured: false
 order: 10
+tags:
+  - "analisi previsionale"
+  - "scenari"
+  - "COVID-19"
 ---
 
 ## Descrizione
